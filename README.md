@@ -115,6 +115,88 @@ python3 gentu_agent.py tools     # list Cotlet.dev tools
 python3 gentu_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Gentu
+
+These are real jobs Gentu users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Gentu account.
+
+### Referrals and letters
+
+#### Can AI find Gentu patients whose GP referral expires before their appointment and draft a request to each GP?
+
+Yes. With Cotlet, ChatGPT or Claude reads the next four weeks of appointments in your signed-in Gentu account, checks each patient's referral dates on the Referrals screen and lists the ones that have expired or will expire before the visit, with a draft request for each GP. Nothing is sent until you say yes.
+
+Ask your agent: "Which patients booked in the next 4 weeks have a GP referral that has expired or expires before the visit? Draft a request to each GP."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to get the list by email.
+
+#### Can AI help link unlinked letters and results in Gentu to the right patient?
+
+Yes. With Cotlet, your agent opens the unlinked letters and results in your signed-in Gentu account, lists the ones older than two days and suggests the patient each one belongs to from the name and date of birth. Nothing is linked until you say yes.
+
+Ask your agent: "List unlinked letters and results older than 2 days in Gentu and suggest the patient each one belongs to. Do not link anything yet."
+
+As an API endpoint: Yes. Save the unlinked list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier.
+
+#### Can AI tell me which consult letters in Gentu have not gone to the referring GP?
+
+Yes. With Cotlet, your agent reads last week's consult letters in your signed-in Gentu account and the Referral Report, and lists the letters still in draft or not yet sent to the referring GP, with patient and doctor.
+
+Ask your agent: "Which consult letters from last week are still drafts or not sent to the referring GP in Gentu? List patient, doctor and GP."
+
+As an API endpoint: Yes. Save the unsent letter list as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier.
+
+#### How do I get Gentu referral data into a spreadsheet, such as new referrals by referring GP?
+
+Yes. Gentu's reports run in the account and the patient list exports. With Cotlet, your agent reads last quarter's Referral Report in your signed-in account and puts new referrals in a sheet by referring GP, with the patient count for each.
+
+Ask your agent: "Put last quarter's new referrals from Gentu in a sheet by referring GP with the number of patients for each."
+
+As an API endpoint: Yes. Save the referral count as an endpoint in Cotlet that returns JSON per GP, and call it each quarter from n8n or Make to fill a Google Sheet.
+
+### Claims and banking
+
+#### Can AI list the rejected Medicare and DVA claims in Gentu this month with the rejection reason?
+
+Yes. Gentu has a page for resolving claim exceptions and rejections. With Cotlet, your agent reads rejected and unpaid Medicare, DVA and fund claims in your signed-in account and lists each with the reason, so you fix them in one pass.
+
+Ask your agent: "Which Medicare, DVA or fund claims in Gentu were rejected or are still unpaid this month? Show the rejection reason for each."
+
+As an API endpoint: Yes. Save the claims check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Can AI check the Gentu Banking report every day and match it to the bank deposit?
+
+Yes. Gentu runs the Banking report itself. With Cotlet, your agent opens it in your signed-in account each day and summarises today's payments by payment type, so you can match the totals to the bank deposit.
+
+Ask your agent: "Summarise today's Gentu Banking report by payment type so I can match it to the bank deposit."
+
+As an API endpoint: Yes. Save the banking summary as an endpoint in Cotlet and call it every evening from n8n, Make or Zapier to get it by email.
+
+### Appointments and reminders
+
+#### Can AI offer a cancelled slot in Gentu to the waitlist?
+
+Partly. Gentu has an Appointment Waitlist. With Cotlet, your agent checks it in your signed-in account for patients who fit the open slot and drafts an SMS to the first two. Cotlet does not send texts itself, and nothing is booked until you say yes.
+
+Ask your agent: "A slot opened on Friday at 9am in Gentu. Who on the waitlist can take it? Draft an SMS to the first two."
+
+#### Can AI find the failed SMS reminders in Gentu so we can call those patients?
+
+Partly. Gentu sends SMS reminders for appointments on its own, through its SMS schedules. With Cotlet, your agent reads this week's appointments and reminder messages in your signed-in account and lists the patients whose reminder failed, so your team can call them.
+
+Ask your agent: "Which SMS reminders failed this week in Gentu? List patient, phone and appointment so we can call them."
+
+As an API endpoint: Yes. Save the failed reminder list as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier.
+
+### Daily checks
+
+#### Can AI do the practice manager's daily checks in Gentu?
+
+Partly. Gentu has the screens for each check, but someone has to open them every day. With Cotlet, your agent goes through them in your signed-in account each morning: expiring referrals, unlinked letters, rejected claims and the Banking report, and sends you one short list.
+
+Ask your agent: "Do my daily Gentu checks: referrals expiring before a visit, unlinked letters, rejected claims and the Banking report. Give me one short list."
+
+As an API endpoint: Yes. Save the daily checks as endpoints in Cotlet and call them every morning from n8n, Make or Zapier to get one email.
+
 ## Questions from Gentu users
 
 **Does Gentu have an API?**
