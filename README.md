@@ -175,7 +175,7 @@ As an API endpoint: Yes. Save the banking summary as an endpoint in Cotlet and c
 
 #### Can AI offer a cancelled slot in Gentu to the waitlist?
 
-Partly. Gentu has an Appointment Waitlist. With Cotlet, your agent checks it in your signed-in account for patients who fit the open slot and drafts an SMS to the first two. Cotlet does not send texts itself, and nothing is booked until you say yes.
+Partly. Gentu has an Appointment Waitlist. With Cotlet, an automation checks it in your signed-in account every 15 minutes in the cloud, finds patients who fit an open slot and drafts an SMS to the first two. Cotlet does not send texts itself, so you send them. Nothing is booked until you say yes.
 
 Ask your agent: "A slot opened on Friday at 9am in Gentu. Who on the waitlist can take it? Draft an SMS to the first two."
 
