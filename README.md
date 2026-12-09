@@ -181,7 +181,7 @@ Ask your agent: "A slot opened on Friday at 9am in Gentu. Who on the waitlist ca
 
 #### Can AI find the failed SMS reminders in Gentu so we can call those patients?
 
-Partly. Gentu sends SMS reminders for appointments on its own, through its SMS schedules. With Cotlet, your agent reads this week's appointments and reminder messages in your signed-in account and lists the patients whose reminder failed, so your team can call them.
+Partly. Gentu sends SMS reminders for appointments on its own, through its SMS schedules. With Cotlet, your agent reads this week's appointments and reminder messages in your signed-in account and lists the patients whose reminder is marked failed, so your team can call them. It cannot see whether a text reached a phone.
 
 Ask your agent: "Which SMS reminders failed this week in Gentu? List patient, phone and appointment so we can call them."
 
@@ -191,7 +191,7 @@ As an API endpoint: Yes. Save the failed reminder list as an endpoint in Cotlet 
 
 #### Can AI do the practice manager's daily checks in Gentu?
 
-Partly. Gentu has the screens for each check, but someone has to open them every day. With Cotlet, your agent goes through them in your signed-in account each morning: expiring referrals, unlinked letters, rejected claims and the Banking report, and sends you one short list.
+Yes. Gentu has the screens for each check, but someone has to open them every day. With Cotlet, your agent goes through them in your signed-in account each morning: expiring referrals, unlinked letters, rejected claims and the Banking report, and sends you one short list. An automation can run it every weekday morning in the cloud.
 
 Ask your agent: "Do my daily Gentu checks: referrals expiring before a visit, unlinked letters, rejected claims and the Banking report. Give me one short list."
 
